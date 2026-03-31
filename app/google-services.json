@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "474736799349",
+    "project_id": "coachtracker-dae0c",
+    "storage_bucket": "coachtracker-dae0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474736799349:android:3743a72333b6248efc123c",
+        "android_client_info": {
+          "package_name": "hr.ferit.filipovictheo.coach_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtfKf_AC4tiLC4akm6BcNfYqhcelgtNmE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
